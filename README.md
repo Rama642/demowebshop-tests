@@ -197,7 +197,7 @@ Izvještaj sadrži: status svakog testa, opis testnih koraka, poruke grešaka te
 test-output/logs/automation.log
 ```
 
-### Screenshots neuspjelih testova
+### Screenshots neuspjelih testova  - ostavio sam prijemjere AddCart koji je padao zbog tipa procesora, (kako bi test ponovo pao samo treba promjeniti u ProductPage-u PRODUCT_PROCESSOR id)
 
 ```
 test-output/screenshots/
@@ -228,5 +228,5 @@ Na isti način nasljeđuje i apstraktna klasa `BaseTest`, koja svim testnim klas
 
 ## Autor
 
-Projekt izrađen u sklopu laboratorijskih vježbi iz kolegija **Testiranje programske podrške**.  
+Projekt izrađen u sklopu laboratorijskih vježbi iz kolegija Metode i tehnike testiranja programske podrške.  
 Ciljana aplikacija: https://demowebshop.tricentis.com/
