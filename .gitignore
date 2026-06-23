@@ -1,0 +1,53 @@
+# ============================================================
+# .gitignore – DemoWebShop Automatski testovi
+# ============================================================
+
+# ─── Build output ───────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ─── Maven ──────────────────────────────────────────────────
+.mvn/
+mvnw
+mvnw.cmd
+
+# ─── IDE datoteke ───────────────────────────────────────────
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# ─── Izvještaji i logovi ────────────────────────────────────
+test-output/
+surefire-reports/
+*.log
+
+# ─── Screenshots (generirane automatski) ────────────────────
+screenshots/
+
+# ─── WebDriverManager cache ─────────────────────────────────
+.wdm/
+
+# ─── OS specifično ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Osjetljivi podaci ──────────────────────────────────────
+# Ako migriraš na env varijable, dodaj:
+# .env
+# secrets.properties

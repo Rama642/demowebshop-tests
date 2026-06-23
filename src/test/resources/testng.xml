@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--
+    DemoWebShop – TestNG testna svita
+    Pokretanje: mvn test -Dbrowser=chrome
+    Cross-browser: mvn test -Dbrowser=firefox
+-->
+<suite name="DemoWebShop Test Suite" verbose="1" parallel="false">
+
+
+    <parameter name="browser" value="chrome"/>
+
+    <!-- ===== TC001–TC004: Login testovi ===== -->
+    <test name="Login Tests">
+        <classes>
+            <class name="com.demowebshop.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== TC005: Registracija testovi ===== -->
+    <test name="Register Tests">
+        <classes>
+            <class name="com.demowebshop.tests.RegisterTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== TC006–TC007: Početna stranica ===== -->
+    <test name="HomePage Tests">
+        <classes>
+            <class name="com.demowebshop.tests.HomePageTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== TC008–TC009: Pretraživanje ===== -->
+    <test name="Search Tests">
+        <classes>
+            <class name="com.demowebshop.tests.SearchTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== TC010–TC011: Košarica ===== -->
+    <test name="Cart Tests">
+        <classes>
+            <class name="com.demowebshop.tests.CartTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== TC012: Stranica proizvoda ===== -->
+    <test name="Product Tests">
+        <classes>
+            <class name="com.demowebshop.tests.ProductTest"/>
+        </classes>
+    </test>
+
+</suite>
